@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://liems.io.vn/sitemap.xml

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400">
+<defs>
+ <linearGradient id="s" x2="0" y2="1"><stop stop-color="#051f28"/><stop offset=".82" stop-color="#12b68c"/></linearGradient>
+ <radialGradient id="r"><stop stop-color="#d8ffda" stop-opacity=".9"/><stop offset="1" stop-color="#70ffbb" stop-opacity="0"/></radialGradient>
+ <path id="star" d="M0-5Q0 0 5 0Q0 0 0 5Q0 0-5 0Q0 0 0-5" fill="white"/>
+</defs>
+<path fill="url(#s)" d="M0 0H300V400H0z"/>
+<circle cx="195" cy="253" r="120" fill="url(#r)"/>
+<circle cx="195" cy="253" r="43" fill="#f1ffe0"/>
+<use href="#star" x="119" y="250"/><use href="#star" x="222" y="88"/><use href="#star" x="255" y="123"/><use href="#star" x="65" y="211"/><use href="#star" x="197" y="37"/><use href="#star" x="264" y="198"/>
+<path d="M0 320 100 275 137 295 210 260 240 271 300 208V400H0" fill="#209c81"/>
+<path d="M0 245 43 268 90 258 230 328 300 259V400H0" fill="#006755"/>
+<path d="M0 283 55 304 88 300 145 324 300 276V400H0" fill="#004b43"/>
+<path d="M0 309 99 347 139 357 300 294V400H0" fill="#06292b"/>
+</svg>
